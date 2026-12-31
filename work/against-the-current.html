@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rerouting UAE imports when the Strait of Hormuz closes — Akash Gajjar</title>
+<meta name="claude:search" content="Personal portfolio website of Akash Gajjar, working in supply chain planning and analytics, looking for roles in the UAE. Separate pages for his work (eight supply chain case studies with plain titles, results and interactive demos), experience and skills, about and contact. Premium minimalist look: porcelain canvas, midnight panels, large type.">
+<meta name="description" content="When ships can’t get through the Strait of Hormuz, should an importer wait, divert to another port or fly the goods in? An optimiser was cheaper on average but much dearer in the worst 5% of outcomes, so a simple days-of-cover rule was the safer choice.">
+<meta name="theme-color" content="#F8F7F4">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="canvas">
+<header class="top" data-top>
+  <a class="brand" href="../index.html">Akash Gajjar</a>
+  <nav class="nav" aria-label="Main">
+    <ul><li><a href="../work/index.html" aria-current="page">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+  </nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" data-menu>Menu</button>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+</div>
+<main id="main">
+
+<article class="cs">
+  <header class="cs-head">
+    <p class="eyebrow crumbs"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="index.html">Work</a> <span aria-hidden="true">/</span> <span class="num">04</span> Shipping and imports</p>
+    <h1 class="cs-title">Rerouting UAE imports when the Strait of Hormuz closes</h1>
+    <p class="cs-line">When ships can’t get through the Strait of Hormuz, should an importer wait, divert to another port or fly the goods in?</p>
+    <dl class="cs-meta">
+      <div><dt>Sector</dt><dd>Shipping and imports</dd></div>
+      <div><dt>Setting</dt><dd>UAE, real ship counts</dd></div>
+      <div><dt>Skill</dt><dd>Logistics &amp; resilience</dd></div>
+      <div><dt>Links</dt><dd><a href="https://akashgajjar07-hue.github.io/against-the-current/" rel="noopener">Live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a> <a href="https://github.com/akashgajjar07-hue/against-the-current" rel="noopener">Code <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div>
+    </dl>
+  </header>
+  <figure class="cs-shot">
+    <a href="https://akashgajjar07-hue.github.io/against-the-current/" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../assets/img/work/against-the-current-800.webp" srcset="../assets/img/work/against-the-current-800.webp 800w, ../assets/img/work/against-the-current.webp 1600w" sizes="(min-width: 1500px) 1400px, 94vw" width="1600" height="1000" decoding="async" alt="The project’s illustration of one supply chain: ships queueing in a strait, port cranes, a truck on the coast road, a warehouse and an aircraft."></a>
+    <figcaption class="media-chip">From the live project</figcaption>
+  </figure>
+  <div class="cs-body">
+    <nav class="cs-toc" aria-label="On this page"><ol><li><a href="#question"><span class="num">01</span> The question</a></li><li><a href="#why"><span class="num">02</span> Why it matters</a></li><li><a href="#did"><span class="num">03</span> What I did</a></li><li><a href="#result"><span class="num">04</span> The result</a></li><li><a href="#try"><span class="num">05</span> Try it</a></li><li><a href="#next"><span class="num">06</span> What I’d do next</a></li></ol></nav>
+    <div class="cs-main">
+      <section class="cs-sec" id="question" aria-labelledby="question-h"><h2 class="cs-h" id="question-h"><span class="num">01</span> The question</h2><p class="cs-lede">When the Strait of Hormuz closes, should an importer wait, divert or fly?</p><p class="cs-p">Real ship counts through the Strait of Hormuz and the Red Sea, compared with a 2019–2022 baseline. Diversion options through alternative UAE ports, each with its own cost and risk.</p></section>
+      <section class="cs-sec" id="why" aria-labelledby="why-h"><h2 class="cs-h" id="why-h"><span class="num">02</span> Why it matters</h2><p class="cs-p">When ships are delayed, businesses still need to serve their customers. The importer must choose where to divert cargo, what to prioritise and how much extra cost to accept.</p><p class="cs-p"><span class="cs-k">Compared with</span> Planner rules based on days of cover.</p></section>
+      <section class="cs-sec" id="did" aria-labelledby="did-h"><h2 class="cs-h" id="did-h"><span class="num">03</span> What I did</h2><ul class="list"><li>Change-point detection on PortWatch ship counts.</li><li>Mixed-integer, sample-average and CVaR optimisers against planner rules.</li><li>Ten thousand simulated futures.</li><li>Experiment protocol committed before any result was seen.</li></ul><p class="cs-data"><span class="pill-data light">Real and simulated data</span> Real IMF PortWatch ship counts and Natural Earth geography; a fictional UAE importer, Meridian Gulf Trading LLC at KEZAD; costs and penalties assumed; outcomes simulated.</p></section>
+      <section class="cs-sec" id="result" aria-labelledby="result-h"><h2 class="cs-h" id="result-h"><span class="num">04</span> The result</h2><p class="cs-lede">An optimiser was cheaper on average but much dearer in the worst 5% of outcomes, so a simple days-of-cover rule was the safer choice.</p><figure class="dpanel big">
+  <div class="dpanel-key"><p class="dpanel-fig">Simple rule kept</p><p class="dpanel-lab">An optimiser was AED 10,471 cheaper on average, but AED 22,058 dearer than a simple days-of-cover rule in the worst 5% of outcomes, across 10,000 simulated futures</p></div>
+  <div class="viz-wide"><svg class="viz" viewBox="0 0 640 230" role="img" aria-label="Optimiser cost minus days-of-cover rule cost: Average outcome -10471 AED, Worst 5% of outcomes 22058 AED" preserveAspectRatio="xMidYMid meet"><line class="axis" x1="250" x2="250" y1="20" y2="200"/><text class="sub" x="240" y="222" text-anchor="end">cheaper</text><text class="sub" x="260" y="222">dearer</text><text class="lab" x="20" y="44">Average outcome</text><rect class="bar hi" x="150.31235832804424" y="56" width="99.68764167195575" height="24" rx="5"/><text class="val hi" x="140.31235832804424" y="74" text-anchor="end">−AED 10,471</text><text class="lab" x="20" y="124">Worst 5% of outcomes</text><rect class="bar warn" x="250" y="136" width="210" height="24" rx="5"/><text class="val warn" x="470" y="154" text-anchor="start">+AED 22,058</text></svg></div><div class="viz-narrow"><svg class="viz" viewBox="0 0 360 132" role="img" aria-label="Optimiser cost minus days-of-cover rule cost: Average outcome -10471, Worst 5% of outcomes 22058" preserveAspectRatio="xMidYMid meet"><text class="lab" x="4" y="15">Average outcome</text><text class="sub" x="356" y="15" text-anchor="end">cheaper</text><rect class="bar hi" x="4" y="24" width="104.43467222776317" height="18" rx="4"/><text class="val hi" x="118.43467222776317" y="39">−AED 10,471</text><text class="lab" x="4" y="81">Worst 5% of outcomes</text><text class="sub" x="356" y="81" text-anchor="end">dearer</text><rect class="bar warn" x="4" y="90" width="220" height="18" rx="4"/><text class="val warn" x="234" y="105">+AED 22,058</text></svg></div>
+  <figcaption><span class="pill-data">Real and simulated data</span></figcaption>
+</figure><dl class="results"><div><dt>Average cost</dt><dd>Optimiser AED 10,471 cheaper than the days-of-cover rule</dd></div><div><dt>Worst 5% of outcomes</dt><dd>Optimiser AED 22,058 dearer</dd></div><div><dt>Tests passed</dt><dd>None of the 16 tests met all four requirements</dd></div><div><dt>Alert lag</dt><dd>61 days for the Red Sea, 6 days for Hormuz</dd></div></dl><p class="fine">Model results from a simulation, not savings delivered at a real company.</p>
+        <div class="rec"><p class="eyebrow on-dark">What I would recommend</p><p>Keep the days-of-cover rule as the default and judge any optimiser on its worst-case cost, not its average. In this study no optimiser earned the switch.</p></div></section>
+      <section class="cs-sec" id="try" aria-labelledby="try-h"><h2 class="cs-h" id="try-h"><span class="num">05</span> Try it</h2><p class="cs-p">A shipment must reach Abu Dhabi before stock runs out. Compare sea, an alternative port and air on cost, delay and the bad days.</p>
+<div class="lab-grid" data-lab="logistics">
+  <form class="lab-controls" onsubmit="return false"><label class="rng"><span class="rng-top"><span>Chance the main route is disrupted</span><output data-out="risk">10%</output></span><input type="range" name="risk" min="0" max="60" step="5" value="10" data-unit="%"></label><label class="rng"><span class="rng-top"><span>Days until stock runs out</span><output data-out="days">24</output></span><input type="range" name="days" min="10" max="45" step="1" value="24" data-unit=""></label><label class="rng"><span class="rng-top"><span>Cost of a stockout day, AED</span><output data-out="pen">5000</output></span><input type="range" name="pen" min="0" max="20000" step="1000" value="5000" data-unit=""></label></form>
+  <div class="lab-out"><div class="lab-chart" data-chart="logistics" role="img" aria-label="Expected and worst-case cost by option"></div><dl class="readout"><div><dt>Lowest expected cost</dt><dd data-r="best">–</dd></div><div><dt>Lowest worst-case cost</dt><dd data-r="safe">–</dd></div></dl><p class="fine">Assumed freight: sea AED 9,000 in 18 days (±2, +14 if disrupted); alternative port AED 13,500 in 20 days (+4 if disrupted); air AED 42,000 in 3 days.</p><p class="advice"><span class="eyebrow">What a planner would do</span> <span data-advice></span></p></div>
+</div>
+<p class="fine">A simplified version of one decision in this project, with illustrative numbers and standard planning formulas. It is not the project’s own model.</p><div class="actions"><a class="btn btn-dark" href="https://akashgajjar07-hue.github.io/against-the-current/" rel="noopener">Open the live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+      <section class="cs-sec" id="next" aria-labelledby="next-h"><h2 class="cs-h" id="next-h"><span class="num">06</span> What I’d do next</h2><ul class="list"><li>Measure how often carriers actually refuse a diversion request.</li><li>Add Khor Fakkan congestion and Oman routing options.</li><li>Have a practitioner review the costs and penalties.</li></ul>
+        <h3 class="cs-sub">Limits of this study</h3><ul class="list muted"><li>The importer, costs and penalties are assumed and unvalidated; the refusal rate is unmeasured.</li><li>Confidence intervals reflect sampling noise only; modelled cost is not cash.</li><li>Khor Fakkan congestion, east-coast risk and Oman options are not modelled.</li><li>The critical reviews are AI-generated; practitioner validation is still pending.</li></ul>
+        <h3 class="cs-sub">Evidence</h3><ul class="list muted"><li>Live site and repository</li><li>Excel workbook and DuckDB SQL</li><li>Management memo and 60-second summary</li></ul>
+        <p class="credit"><span class="eyebrow">How it was built</span> Built with AI assistance (Claude Code).</p></section>
+    </div>
+  </div>
+  <nav class="pn" aria-label="More projects">
+    <a href="grounded-no-more.html"><span class="eyebrow">Previous project</span><span class="pn-t">Spare parts planning for an airline fleet</span></a>
+    <a href="the-last-dose.html" class="pn-next"><span class="eyebrow">Next project</span><span class="pn-t">Medicine stock for hospitals during shortages</span></a>
+  </nav>
+  <p class="backto"><a class="link" href="index.html">All eight projects <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-row">
+    <p class="foot-name">Akash Gajjar<span> · Supply chain planning and analytics</span></p>
+    <ul class="foot-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+      <li><a href="https://www.linkedin.com/in/akash-gajjar-613a80278" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/akashgajjar07-hue" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <p class="foot-note">Project figures are model results unless marked as real data. Project pictures come from each project’s own site.</p>
+</footer>
+</div>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/lab.js" defer></script>
+</body>
+</html>

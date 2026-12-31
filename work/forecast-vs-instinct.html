@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine learning vs classical forecasting for a grocery chain — Akash Gajjar</title>
+<meta name="claude:search" content="Personal portfolio website of Akash Gajjar, working in supply chain planning and analytics, looking for roles in the UAE. Separate pages for his work (eight supply chain case studies with plain titles, results and interactive demos), experience and skills, about and contact. Premium minimalist look: porcelain canvas, midnight panels, large type.">
+<meta name="description" content="Is machine learning worth it for store-level demand forecasts, and which forecasts still need a planner to check? On real sales from 12 stores, LightGBM made fewer errors than the best classical method and won on 83 of 96 product series.">
+<meta name="theme-color" content="#F8F7F4">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="canvas">
+<header class="top" data-top>
+  <a class="brand" href="../index.html">Akash Gajjar</a>
+  <nav class="nav" aria-label="Main">
+    <ul><li><a href="../work/index.html" aria-current="page">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+  </nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" data-menu>Menu</button>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+</div>
+<main id="main">
+
+<article class="cs">
+  <header class="cs-head">
+    <p class="eyebrow crumbs"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="index.html">Work</a> <span aria-hidden="true">/</span> <span class="num">02</span> Grocery (FMCG)</p>
+    <h1 class="cs-title">Machine learning vs classical forecasting for a grocery chain</h1>
+    <p class="cs-line">Is machine learning worth it for store-level demand forecasts, and which forecasts still need a planner to check?</p>
+    <dl class="cs-meta">
+      <div><dt>Sector</dt><dd>Grocery (FMCG)</dd></div>
+      <div><dt>Setting</dt><dd>Ecuador, real data</dd></div>
+      <div><dt>Skill</dt><dd>Demand planning</dd></div>
+      <div><dt>Links</dt><dd><a href="https://akashgajjar07-hue.github.io/forecast-vs-instinct/" rel="noopener">Live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a> <a href="https://github.com/akashgajjar07-hue/forecast-vs-instinct" rel="noopener">Code <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div>
+    </dl>
+  </header>
+  <figure class="cs-shot">
+    <a href="https://akashgajjar07-hue.github.io/forecast-vs-instinct/" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../assets/img/work/forecast-vs-instinct-800.webp" srcset="../assets/img/work/forecast-vs-instinct-800.webp 800w, ../assets/img/work/forecast-vs-instinct.webp 1600w" sizes="(min-width: 1500px) 1400px, 94vw" width="1600" height="1000" decoding="async" alt="The project’s overview page: holdout forecast error of 12.6%, review-band error 1.96 times the accept band, and 80.3% interval coverage."></a>
+    <figcaption class="media-chip">From the live project</figcaption>
+  </figure>
+  <div class="cs-body">
+    <nav class="cs-toc" aria-label="On this page"><ol><li><a href="#question"><span class="num">01</span> The question</a></li><li><a href="#why"><span class="num">02</span> Why it matters</a></li><li><a href="#did"><span class="num">03</span> What I did</a></li><li><a href="#result"><span class="num">04</span> The result</a></li><li><a href="#try"><span class="num">05</span> Try it</a></li><li><a href="#next"><span class="num">06</span> What I’d do next</a></li></ol></nav>
+    <div class="cs-main">
+      <section class="cs-sec" id="question" aria-labelledby="question-h"><h2 class="cs-h" id="question-h"><span class="num">01</span> The question</h2><p class="cs-lede">Can machine learning beat a planner’s favourite forecast, and when should you trust it?</p><p class="cs-p">12 stores × 8 product families = 96 daily series, forecast 14 days ahead.</p></section>
+      <section class="cs-sec" id="why" aria-labelledby="why-h"><h2 class="cs-h" id="why-h"><span class="num">02</span> Why it matters</h2><p class="cs-p">A planner cannot check hundreds of forecasts by hand. Two questions matter: is machine learning actually better than simple methods, and which forecasts need a human look?</p><p class="cs-p"><span class="cs-k">Compared with</span> Four classical methods. The best of them, Holt-Winters, is the bar to beat.</p></section>
+      <section class="cs-sec" id="did" aria-labelledby="did-h"><h2 class="cs-h" id="did-h"><span class="num">03</span> What I did</h2><ul class="list"><li>LightGBM against four classical methods.</li><li>Scaled split-conformal 80% prediction intervals.</li><li>A Forecast Trust Index that ranks series by how far to trust them.</li><li>Holdout scored once, after freezing the models with a SHA-256 hash.</li></ul><p class="cs-data"><span class="pill-data light">Real public data</span> Kaggle Store Sales, Corporación Favorita (Ecuador). Raw data is not redistributed; per-series values are published as indices.</p></section>
+      <section class="cs-sec" id="result" aria-labelledby="result-h"><h2 class="cs-h" id="result-h"><span class="num">04</span> The result</h2><p class="cs-lede">On real sales from 12 stores, LightGBM made fewer errors than the best classical method and won on 83 of 96 product series.</p><figure class="dpanel big">
+  <div class="dpanel-key"><p class="dpanel-fig">17.2% → 12.6%</p><p class="dpanel-lab">forecast error (WAPE), classical method vs machine learning, on unseen weeks</p></div>
+  <div class="viz-wide"><svg class="viz" viewBox="0 0 640 340" role="img" aria-label="Holdout WAPE, lower is better: Holt-Winters 17.23%, LightGBM + bias correction 13.02%, LightGBM 12.57%" preserveAspectRatio="xMidYMid meet"><line class="axis" x1="20" x2="620" y1="270" y2="270"/><rect class="bar" x="20" y="64.64285714285717" width="181.33333333333334" height="205.35714285714283" rx="6"/><text class="val" x="30" y="52.64285714285717">17.23%</text><text class="lab" x="20" y="296">Holt-Winters</text><rect class="bar" x="229.33333333333334" y="114.82008125362742" width="181.33333333333334" height="155.17991874637258" rx="6"/><text class="val" x="239.33333333333334" y="102.82008125362742">13.02%</text><text class="lab" x="229.33333333333334" y="296">LightGBM + bias correction</text><rect class="bar hi" x="438.6666666666667" y="120.18344250062185" width="181.33333333333334" height="149.81655749937815" rx="6"/><text class="val hi" x="448.6666666666667" y="108.18344250062185">12.57%</text><text class="lab" x="438.6666666666667" y="296">LightGBM</text></svg></div><div class="viz-narrow"><svg class="viz" viewBox="0 0 360 198" role="img" aria-label="Holdout WAPE, lower is better: Holt-Winters 17.23, LightGBM + bias correction 13.02, LightGBM 12.57" preserveAspectRatio="xMidYMid meet"><text class="lab" x="4" y="15">Holt-Winters</text><rect class="bar " x="4" y="24" width="220" height="18" rx="4"/><text class="val " x="234" y="39">17.23%</text><text class="lab" x="4" y="81">LightGBM + bias correction</text><rect class="bar " x="4" y="90" width="166.24492164828786" height="18" rx="4"/><text class="val " x="180.24492164828786" y="105">13.02%</text><text class="lab" x="4" y="147">LightGBM</text><rect class="bar hi" x="4" y="156" width="160.49912942542076" height="18" rx="4"/><text class="val hi" x="174.49912942542076" y="171">12.57%</text></svg></div>
+  <figcaption><span class="pill-data">Real public data</span></figcaption>
+</figure><dl class="results"><div><dt>Holdout WAPE</dt><dd>LightGBM 12.57% vs Holt-Winters 17.23%: 27% less mis-forecast volume</dd></div><div><dt>Series won</dt><dd>83 of 96</dd></div><div><dt>Daily 80% intervals</dt><dd>Covered 80.3% of actuals</dd></div><div><dt>14-day 80% band</dt><dd>Covered only 72.6%</dd></div><div><dt>Trust Index</dt><dd>Spearman −0.637 against −0.442 for volatility alone</dd></div><div><dt>Bias-correction “planner”</dt><dd>Made accuracy worse: 12.57% → 13.02%</dd></div><div><dt>Flagged for review</dt><dd>22 of 96 series</dd></div></dl><p class="fine">Results on real public data, scored on a frozen holdout.</p>
+        <div class="rec"><p class="eyebrow on-dark">What I would recommend</p><p>Use the model as the default forecast and spend review time on the 22 series the Trust Index flags, not all 96. Avoid blanket bias corrections; they made accuracy worse. Hold a wider buffer on 14-day totals, where the 80% band covered only 72.6% of actuals.</p></div></section>
+      <section class="cs-sec" id="try" aria-labelledby="try-h"><h2 class="cs-h" id="try-h"><span class="num">05</span> Try it</h2><p class="cs-p">Change the trend, the seasonal swing and the noise, then pick a method. See how the forecast and the stock you need to cover it move.</p>
+<div class="lab-grid" data-lab="forecast">
+  <form class="lab-controls" onsubmit="return false"><label class="rng"><span class="rng-top"><span>Trend, units a week</span><output data-out="trend">2</output></span><input type="range" name="trend" min="-6" max="6" step="1" value="2" data-unit=""></label><label class="rng"><span class="rng-top"><span>Seasonal swing</span><output data-out="season">20%</output></span><input type="range" name="season" min="0" max="40" step="5" value="20" data-unit="%"></label><label class="rng"><span class="rng-top"><span>Demand noise</span><output data-out="noise">10%</output></span><input type="range" name="noise" min="0" max="30" step="5" value="10" data-unit="%"></label><fieldset class="seg"><legend>Forecast method</legend><div><label><input type="radio" name="method" value="naive"><span>Last week</span></label><label><input type="radio" name="method" value="ma"><span>4-week average</span></label><label><input type="radio" name="method" value="ses" checked><span>Smoothing + trend</span></label></div></fieldset></form>
+  <div class="lab-out"><div class="lab-chart" data-chart="forecast" role="img" aria-label="History and forecast chart"></div><dl class="readout"><div><dt>Forecast, next 4 weeks</dt><dd data-r="f4">–</dd></div><div><dt>Backtest error (WAPE)</dt><dd data-r="wape">–</dd></div><div><dt>Stock to cover 4 weeks at 95%</dt><dd data-r="cover">–</dd></div></dl><p class="advice"><span class="eyebrow">What a planner would do</span> <span data-advice></span></p></div>
+</div>
+<p class="fine">A simplified version of one decision in this project, with illustrative numbers and standard planning formulas. It is not the project’s own model.</p><div class="actions"><a class="btn btn-dark" href="https://akashgajjar07-hue.github.io/forecast-vs-instinct/" rel="noopener">Open the live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+      <section class="cs-sec" id="next" aria-labelledby="next-h"><h2 class="cs-h" id="next-h"><span class="num">06</span> What I’d do next</h2><ul class="list"><li>Forecast at product level rather than product family.</li><li>Test the same approach on UAE grocery data.</li><li>Rebuild the trust score so promotions count the right way.</li></ul>
+        <h3 class="cs-sub">Limits of this study</h3><ul class="list muted"><li>Observed sales, not unconstrained demand.</li><li>Family level only, not SKU level.</li><li>Ecuador, not the UAE. The UAE Scenario Lab uses editable demonstration assumptions, not measured uplift.</li><li>Promotions are counts only; short holdout (June to August 2017).</li><li>The Trust Index is mostly past accuracy, and its promotion flag pointed the wrong way.</li></ul>
+        <h3 class="cs-sub">Evidence</h3><ul class="list muted"><li>Live dashboard and repository</li><li>Continuous integration checks</li><li>Excel formulas checked by a Python evaluator</li></ul>
+        </section>
+    </div>
+  </div>
+  <nav class="pn" aria-label="More projects">
+    <a href="retail-floor-to-planning-desk.html"><span class="eyebrow">Previous project</span><span class="pn-t">Store replenishment for a fashion retailer</span></a>
+    <a href="grounded-no-more.html" class="pn-next"><span class="eyebrow">Next project</span><span class="pn-t">Spare parts planning for an airline fleet</span></a>
+  </nav>
+  <p class="backto"><a class="link" href="index.html">All eight projects <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-row">
+    <p class="foot-name">Akash Gajjar<span> · Supply chain planning and analytics</span></p>
+    <ul class="foot-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+      <li><a href="https://www.linkedin.com/in/akash-gajjar-613a80278" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/akashgajjar07-hue" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <p class="foot-note">Project figures are model results unless marked as real data. Project pictures come from each project’s own site.</p>
+</footer>
+</div>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/lab.js" defer></script>
+</body>
+</html>

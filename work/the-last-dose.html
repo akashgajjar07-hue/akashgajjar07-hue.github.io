@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicine stock for hospitals during shortages — Akash Gajjar</title>
+<meta name="claude:search" content="Personal portfolio website of Akash Gajjar, working in supply chain planning and analytics, looking for roles in the UAE. Separate pages for his work (eight supply chain case studies with plain titles, results and interactive demos), experience and skills, about and contact. Premium minimalist look: porcelain canvas, midnight panels, large type.">
+<meta name="description" content="How much extra medicine should a hospital network hold for shortages, where should it sit, and does a second supplier help? Extra stock in the central warehouse roughly halved unmet demand, but nearly doubled the value of stock held.">
+<meta name="theme-color" content="#F8F7F4">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="canvas">
+<header class="top" data-top>
+  <a class="brand" href="../index.html">Akash Gajjar</a>
+  <nav class="nav" aria-label="Main">
+    <ul><li><a href="../work/index.html" aria-current="page">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+  </nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" data-menu>Menu</button>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+</div>
+<main id="main">
+
+<article class="cs">
+  <header class="cs-head">
+    <p class="eyebrow crumbs"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="index.html">Work</a> <span aria-hidden="true">/</span> <span class="num">05</span> Healthcare supply</p>
+    <h1 class="cs-title">Medicine stock for hospitals during shortages</h1>
+    <p class="cs-line">How much extra medicine should a hospital network hold for shortages, where should it sit, and does a second supplier help?</p>
+    <dl class="cs-meta">
+      <div><dt>Sector</dt><dd>Healthcare supply</dd></div>
+      <div><dt>Setting</dt><dd>Abu Dhabi, simulated</dd></div>
+      <div><dt>Skill</dt><dd>Procurement &amp; supply risk</dd></div>
+      <div><dt>Links</dt><dd><a href="https://akashgajjar07-hue.github.io/the-last-dose/" rel="noopener">Live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a> <a href="https://github.com/akashgajjar07-hue/the-last-dose" rel="noopener">Code <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div>
+    </dl>
+  </header>
+  <figure class="cs-shot">
+    <a href="https://akashgajjar07-hue.github.io/the-last-dose/" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../assets/img/work/the-last-dose-800.webp" srcset="../assets/img/work/the-last-dose-800.webp 800w, ../assets/img/work/the-last-dose.webp 1600w" sizes="(min-width: 1500px) 1400px, 94vw" width="1600" height="1000" decoding="async" alt="The project’s rendered hero: fictional, unbranded medicine bottles, vials and blister packs on pale plinths."></a>
+    <figcaption class="media-chip">From the live project</figcaption>
+  </figure>
+  <div class="cs-body">
+    <nav class="cs-toc" aria-label="On this page"><ol><li><a href="#question"><span class="num">01</span> The question</a></li><li><a href="#why"><span class="num">02</span> Why it matters</a></li><li><a href="#did"><span class="num">03</span> What I did</a></li><li><a href="#result"><span class="num">04</span> The result</a></li><li><a href="#try"><span class="num">05</span> Try it</a></li><li><a href="#next"><span class="num">06</span> What I’d do next</a></li></ol></nav>
+    <div class="cs-main">
+      <section class="cs-sec" id="question" aria-labelledby="question-h"><h2 class="cs-h" id="question-h"><span class="num">01</span> The question</h2><p class="cs-lede">How much medicine stock is enough, and where should it sit?</p><p class="cs-p">Three echelons: authorised agents holding a six-month floor, a central warehouse and six hospitals. 150 medicines, first-expiry-first-out batches, two simulated years.</p></section>
+      <section class="cs-sec" id="why" aria-labelledby="why-h"><h2 class="cs-h" id="why-h"><span class="num">02</span> Why it matters</h2><p class="cs-p">When does extra stock protect availability, and when does it simply expire? When does moving stock between hospitals beat buying more? How much does a second supplier help if both rely on the same factory?</p><p class="cs-p"><span class="cs-k">Compared with</span> P0, the network as it runs today in the study.</p></section>
+      <section class="cs-sec" id="did" aria-labelledby="did-h"><h2 class="cs-h" id="did-h"><span class="num">03</span> What I did</h2><ul class="list"><li>Five plans (P0–P4) against eight situations (S0–S7), from normal operations to factory shutdowns and quality holds.</li><li>Six paired runs with common random numbers, so plans face the same events.</li><li>75 automated tests and a claim registry of 37 published claims.</li></ul><p class="cs-data"><span class="pill-data light">Simulated data</span> A fictional Abu Dhabi hospital network with simulated operational data. Educational only: not clinical, procurement or regulatory advice, and not professionally validated.</p></section>
+      <section class="cs-sec" id="result" aria-labelledby="result-h"><h2 class="cs-h" id="result-h"><span class="num">04</span> The result</h2><p class="cs-lede">Extra stock in the central warehouse roughly halved unmet demand, but nearly doubled the value of stock held.</p><figure class="dpanel big">
+  <div class="dpanel-key"><p class="dpanel-fig">−49%</p><p class="dpanel-lab">unmet demand with extra central stock, while stock value rose from AED 8.2M to 15.1M</p></div>
+  <div class="viz-wide"><svg class="viz" viewBox="0 0 640 148" role="img" aria-label="Unmet demand in normal operations, two years: Today’s plan 8645 DDE, Extra central stock 4450 DDE" preserveAspectRatio="xMidYMid meet"><text class="lab" x="20" y="24">Today’s plan</text><rect class="bar" x="20" y="34" width="420" height="22" rx="5"/><text class="val" x="452" y="51">8,645 DDE</text><text class="sub" x="620" y="24" text-anchor="end">AED 8.2M stock</text><text class="lab" x="20" y="88">Extra central stock</text><rect class="bar hi" x="20" y="98" width="216.19433198380565" height="22" rx="5"/><text class="val hi" x="248.19433198380565" y="115">4,450 DDE</text><text class="sub" x="620" y="88" text-anchor="end">AED 15.1M stock</text></svg></div><div class="viz-narrow"><svg class="viz" viewBox="0 0 360 132" role="img" aria-label="Unmet demand in normal operations, two years: Today’s plan 8645, Extra central stock 4450" preserveAspectRatio="xMidYMid meet"><text class="lab" x="4" y="15">Today’s plan</text><text class="sub" x="356" y="15" text-anchor="end">AED 8.2M stock</text><rect class="bar " x="4" y="24" width="220" height="18" rx="4"/><text class="val " x="234" y="39">8,645 DDE</text><text class="lab" x="4" y="81">Extra central stock</text><text class="sub" x="356" y="81" text-anchor="end">AED 15.1M stock</text><rect class="bar hi" x="4" y="90" width="113.24465008675534" height="18" rx="4"/><text class="val hi" x="127.24465008675534" y="105">4,450 DDE</text></svg></div>
+  <figcaption><span class="pill-data">Simulated data</span></figcaption>
+</figure><dl class="results"><div><dt>Unmet demand, normal operations</dt><dd>8,645 → 4,450 demand-day equivalents with extra stock (about −49%)</dd></div><div><dt>Average stock value</dt><dd>AED 8.2M → AED 15.1M</dd></div><div><dt>Carrying cost</dt><dd>About AED 684K a year, at an assumed 10%</dd></div><div><dt>Across situations</dt><dd>Extra stock roughly halves unmet demand in 6 of 8</dd></div><div><dt>Second distributor</dt><dd>−1,031 more, but almost all of it rests on one assumed outage rate</dd></div><div><dt>Independent maker</dt><dd>Better only in a quality hold; about AED 5.2M in price premiums over two years</dd></div></dl><p class="fine">Model results from a simulation, not savings delivered at a real company.</p>
+        <div class="rec"><p class="eyebrow on-dark">What I would recommend</p><p>Hold up to 60 extra days of central stock for critical single-source medicines first. Treat a second distributor that buys from the same factories as weak protection. Pay for an independent manufacturer only where quality holds are the main risk.</p></div></section>
+      <section class="cs-sec" id="try" aria-labelledby="try-h"><h2 class="cs-h" id="try-h"><span class="num">05</span> Try it</h2><p class="cs-p">A supplier shortage cuts deliveries for a few weeks. Does building stock ahead protect service, and what does it leave behind?</p>
+<div class="lab-grid" data-lab="supply">
+  <form class="lab-controls" onsubmit="return false"><label class="rng"><span class="rng-top"><span>Weekly supply, units</span><output data-out="cap">1200</output></span><input type="range" name="cap" min="800" max="1400" step="50" value="1200" data-unit=""></label><label class="rng"><span class="rng-top"><span>Supply cut during the shortage</span><output data-out="cut">40%</output></span><input type="range" name="cut" min="0" max="80" step="10" value="40" data-unit="%"></label><label class="rng"><span class="rng-top"><span>Shortage length, weeks</span><output data-out="wk">3</output></span><input type="range" name="wk" min="1" max="6" step="1" value="3" data-unit=""></label><fieldset class="seg"><legend>Build stock ahead before week 5</legend><div><label><input type="radio" name="build" value="0" checked><span>No</span></label><label><input type="radio" name="build" value="1"><span>Yes, at full supply</span></label></div></fieldset></form>
+  <div class="lab-out"><div class="lab-chart" data-chart="supply" role="img" aria-label="Demand, supply and backlog over 12 weeks"></div><ul class="key"><li><i class="k-line"></i>Demand</li><li><i class="k-bar"></i>Supply</li><li><i class="k-stock"></i>Stock</li><li><i class="k-back"></i>Backlog</li></ul><dl class="readout"><div><dt>Orders on time (OTIF)</dt><dd data-r="otif">–</dd></div><div><dt>Peak backlog</dt><dd data-r="peak">–</dd></div><div><dt>Stock left at week 12</dt><dd data-r="endinv">–</dd></div></dl><p class="fine">Demand plan: 1,000 units a week, rising to 1,150 in weeks 8–10. Shortage starts in week 5.</p><p class="advice"><span class="eyebrow">What a planner would do</span> <span data-advice></span></p></div>
+</div>
+<p class="fine">A simplified version of one decision in this project, with illustrative numbers and standard planning formulas. It is not the project’s own model.</p><div class="actions"><a class="btn btn-dark" href="https://akashgajjar07-hue.github.io/the-last-dose/" rel="noopener">Open the live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+      <section class="cs-sec" id="next" aria-labelledby="next-h"><h2 class="cs-h" id="next-h"><span class="num">06</span> What I’d do next</h2><ul class="list"><li>Replace the assumed outage rate with sourced data before judging a second distributor.</li><li>Check how much stock distributors really hold, instead of assuming six months.</li><li>Ask a hospital supply chain team to review the plans.</li></ul>
+        <h3 class="cs-sub">Limits of this study</h3><ul class="list muted"><li>Educational simulation of a fictional network; not clinical, procurement or regulatory advice.</li><li>Units are inventory units, never patient doses.</li><li>The second-distributor gain depends on one unsourced outage assumption.</li><li>No pharmacist, hospital supply chain team or regulator has reviewed it.</li></ul>
+        <h3 class="cs-sub">Evidence</h3><ul class="list muted"><li>Live site and repository</li><li>75 tests, claim registry of 37 claims</li><li>Release notes and a rollback point for every version</li></ul>
+        <p class="credit"><span class="eyebrow">How it was built</span> Akash set the question, the Abu Dhabi setting, the plans and the situations, directed the research and design, and reviewed every version. AI assistants (Claude and ChatGPT) did much of the coding, testing, analysis and site building under his direction.</p></section>
+    </div>
+  </div>
+  <nav class="pn" aria-label="More projects">
+    <a href="against-the-current.html"><span class="eyebrow">Previous project</span><span class="pn-t">Rerouting UAE imports when the Strait of Hormuz closes</span></a>
+    <a href="before-it-spoils.html" class="pn-next"><span class="eyebrow">Next project</span><span class="pn-t">Ordering fresh bread: availability vs waste</span></a>
+  </nav>
+  <p class="backto"><a class="link" href="index.html">All eight projects <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-row">
+    <p class="foot-name">Akash Gajjar<span> · Supply chain planning and analytics</span></p>
+    <ul class="foot-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+      <li><a href="https://www.linkedin.com/in/akash-gajjar-613a80278" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/akashgajjar07-hue" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <p class="foot-note">Project figures are model results unless marked as real data. Project pictures come from each project’s own site.</p>
+</footer>
+</div>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/lab.js" defer></script>
+</body>
+</html>

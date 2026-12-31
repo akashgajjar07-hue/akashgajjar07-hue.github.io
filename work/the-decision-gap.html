@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When to stop waiting for an overdue order — Akash Gajjar</title>
+<meta name="claude:search" content="Personal portfolio website of Akash Gajjar, working in supply chain planning and analytics, looking for roles in the UAE. Separate pages for his work (eight supply chain case studies with plain titles, results and interactive demos), experience and skills, about and contact. Premium minimalist look: porcelain canvas, midnight panels, large type.">
+<meta name="description" content="An order is overdue. Should a planner keep counting it as on its way, or treat it as lost and order again? When overdue orders really were lost (simulated), treating them as lost raised demand served from 22.4% to 64.2%. When late orders still arrive, the same rule can do harm.">
+<meta name="theme-color" content="#F8F7F4">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="canvas">
+<header class="top" data-top>
+  <a class="brand" href="../index.html">Akash Gajjar</a>
+  <nav class="nav" aria-label="Main">
+    <ul><li><a href="../work/index.html" aria-current="page">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+  </nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" data-menu>Menu</button>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+</div>
+<main id="main">
+
+<article class="cs">
+  <header class="cs-head">
+    <p class="eyebrow crumbs"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="index.html">Work</a> <span aria-hidden="true">/</span> <span class="num">08</span> Supply chain planning</p>
+    <h1 class="cs-title">When to stop waiting for an overdue order</h1>
+    <p class="cs-line">An order is overdue. Should a planner keep counting it as on its way, or treat it as lost and order again?</p>
+    <dl class="cs-meta">
+      <div><dt>Sector</dt><dd>Supply chain planning</dd></div>
+      <div><dt>Setting</dt><dd>Simulated, incl. a fictional UAE importer</dd></div>
+      <div><dt>Skill</dt><dd>Ordering decisions</dd></div>
+      <div><dt>Links</dt><dd><a href="https://akashgajjar07-hue.github.io/the-decision-gap/" rel="noopener">Live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a> <a href="https://github.com/akashgajjar07-hue/the-decision-gap" rel="noopener">Code <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></dd></div>
+    </dl>
+  </header>
+  <figure class="cs-shot">
+    <a href="https://akashgajjar07-hue.github.io/the-decision-gap/" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../assets/img/work/the-decision-gap-800.webp" srcset="../assets/img/work/the-decision-gap-800.webp 800w, ../assets/img/work/the-decision-gap.webp 1600w" sizes="(min-width: 1500px) 1400px, 94vw" width="1600" height="1000" decoding="async" alt="The project’s hero picture: a human head and a machine head made of points of light, facing each other across a gap."></a>
+    <figcaption class="media-chip">From the live project</figcaption>
+  </figure>
+  <div class="cs-body">
+    <nav class="cs-toc" aria-label="On this page"><ol><li><a href="#question"><span class="num">01</span> The question</a></li><li><a href="#why"><span class="num">02</span> Why it matters</a></li><li><a href="#did"><span class="num">03</span> What I did</a></li><li><a href="#result"><span class="num">04</span> The result</a></li><li><a href="#try"><span class="num">05</span> Try it</a></li><li><a href="#next"><span class="num">06</span> What I’d do next</a></li></ol></nav>
+    <div class="cs-main">
+      <section class="cs-sec" id="question" aria-labelledby="question-h"><h2 class="cs-h" id="question-h"><span class="num">01</span> The question</h2><p class="cs-lede">Before buying a smarter model, what would change the answer?</p><p class="cs-p">Experiment 1 compares five ways of reading the same open order inside a standard ordering formula. Experiment 2 is a port-disruption decision for a fictional UAE importer, made with and without confirming one piece of information.</p></section>
+      <section class="cs-sec" id="why" aria-labelledby="why-h"><h2 class="cs-h" id="why-h"><span class="num">02</span> Why it matters</h2><p class="cs-p">Planners are offered smarter models, but a decision can also fail because of how its facts are read. An overdue order is one example: is it late, or lost?</p><p class="cs-p"><span class="cs-k">Compared with</span> The standard order-up-to formula, which counts every undelivered order as still coming.</p></section>
+      <section class="cs-sec" id="did" aria-labelledby="did-h"><h2 class="cs-h" id="did-h"><span class="num">03</span> What I did</h2><ul class="list"><li>An ordering formula compared across five ways of reading the same open order, on 3,000 InventoryBench-style problems.</li><li>A port-disruption decision compared with and without confirming one piece of information.</li><li>A six-question checklist based on Decision Quality (Spetzler, Winter and Meyer, 2016), sorting facts into known, assumed and unknown.</li><li>Bootstrap intervals from 1,000 demand paths, reported as 95% intervals.</li></ul><p class="cs-data"><span class="pill-data light">Simulated data</span> Simulated experiments: 3,000 InventoryBench-style ordering problems, and a fictional UAE importer during a Strait of Hormuz disruption. No client data, no human participants, and no AI system was run.</p></section>
+      <section class="cs-sec" id="result" aria-labelledby="result-h"><h2 class="cs-h" id="result-h"><span class="num">04</span> The result</h2><p class="cs-lede">When overdue orders really were lost (simulated), treating them as lost raised demand served from 22.4% to 64.2%. When late orders still arrive, the same rule can do harm.</p><figure class="dpanel big">
+  <div class="dpanel-key"><p class="dpanel-fig">22.4% → 64.2%</p><p class="dpanel-lab">of demand served by treating an overdue order as lost, when overdue orders really were lost (simulated)</p></div>
+  <div class="viz-wide"><svg class="viz" viewBox="0 0 640 320" role="img" aria-label="Share of demand served, simulated: Demand served 22.4% to 64.2%" preserveAspectRatio="xMidYMid meet"><text class="sub" x="130" y="24" text-anchor="middle">Counted as coming</text><text class="sub" x="420" y="24" text-anchor="middle">Treated as lost</text><line class="axis" x1="130" x2="130" y1="40" y2="290"/><line class="axis" x1="420" x2="420" y1="40" y2="290"/><line class="slope hi" x1="130" y1="228.48000000000002" x2="420" y2="132.34"/><circle class="dot hi" cx="130" cy="228.48000000000002" r="6"/><circle class="dot hi" cx="420" cy="132.34" r="7"/><text class="val hi" x="114" y="233.48000000000002" text-anchor="end">22.4%</text><text class="val hi" x="436" y="137.34">64.2%</text><text class="lab" x="436" y="158.34">Demand served</text></svg></div><div class="viz-narrow"><svg class="viz" viewBox="0 0 360 94" role="img" aria-label="Share of demand served, simulated: Demand served 22.4 to 64.2" preserveAspectRatio="xMidYMid meet"><text class="lab" x="4" y="15">Demand served</text><rect class="bar " x="4" y="24" width="49.279999999999994" height="18" rx="4"/><text class="val " x="63.279999999999994" y="39">22.4% <tspan class="sub">Counted as coming</tspan></text><rect class="bar hi" x="4" y="52" width="141.24" height="18" rx="4"/><text class="val hi" x="155.24" y="67">64.2% <tspan class="sub">Treated as lost</tspan></text></svg></div>
+  <figcaption><span class="pill-data">Simulated data</span></figcaption>
+</figure><dl class="results"><div><dt>Overdue order treated as lost</dt><dd>When overdue orders really were lost (simulated): demand served 22.4% → 64.2% (+41.8 percentage points); score +0.27</dd></div><div><dt>Late orders that still arrive</dt><dd>Score −0.19 when 40% of orders arrived 3 to 8 periods late and none were lost</dd></div><div><dt>One true answer in a port disruption</dt><dd>AED 5,080 gross expected value (Case B, 30% refusal)</dd></div><div><dt>Trusting a source too much</dt><dd>Treating a 60%-reliable answer as 90% reliable added AED 2,940 of expected cost</dd></div><div><dt>Truthful supplier answer</dt><dd>+0.009 score: real but small</dd></div></dl><p class="fine">Model results from a simulation, not savings delivered at a real company.</p>
+        <div class="rec"><p class="eyebrow on-dark">What I would recommend</p><p>Before buying a better model, find which part of the decision is failing. Treat an overdue order as a question, not a fact: count it as lost only when the supplier’s record supports that. Ask for confirmation only when the answer could change the decision, the source is reliable and the answer arrives in time.</p></div></section>
+      <section class="cs-sec" id="try" aria-labelledby="try-h"><h2 class="cs-h" id="try-h"><span class="num">05</span> Try it</h2><p class="cs-p">The live project has its own interactive pages, with every figure on this page and the evidence behind it.</p><div class="actions"><a class="btn btn-dark" href="https://akashgajjar07-hue.github.io/the-decision-gap/" rel="noopener">Open the live project <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-line" href="https://github.com/akashgajjar07-hue/the-decision-gap" rel="noopener">Read the code <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+      <section class="cs-sec" id="next" aria-labelledby="next-h"><h2 class="cs-h" id="next-h"><span class="num">06</span> What I’d do next</h2><ul class="list"><li>Run the planned human-forecasting experiment once its data can be obtained and checked.</li><li>Test the rules on measured supplier delivery records instead of synthetic scenarios.</li></ul>
+        <h3 class="cs-sub">Limits of this study</h3><ul class="list muted"><li>Synthetic scenarios, not measured UAE or company operations.</li><li>No human participants; no AI system was run.</li><li>Intervals apply only to the demand patterns and simulator used.</li><li>The cut-off rule encodes knowledge of one supplier’s delivery times.</li><li>A planned human-forecasting experiment is blocked because its data could not be obtained and checked.</li></ul>
+        <h3 class="cs-sub">Evidence</h3><ul class="list muted"><li>Live site and Evidence Room</li><li>Code and evidence on GitHub</li><li>Excel toolkit</li></ul>
+        </section>
+    </div>
+  </div>
+  <nav class="pn" aria-label="More projects">
+    <a href="the-case-for-flight.html"><span class="eyebrow">Previous project</span><span class="pn-t">Drones vs vans for last-mile delivery</span></a>
+    <a href="retail-floor-to-planning-desk.html" class="pn-next"><span class="eyebrow">Next project</span><span class="pn-t">Store replenishment for a fashion retailer</span></a>
+  </nav>
+  <p class="backto"><a class="link" href="index.html">All eight projects <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-row">
+    <p class="foot-name">Akash Gajjar<span> · Supply chain planning and analytics</span></p>
+    <ul class="foot-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../work/index.html">Work</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li>
+      <li><a href="https://www.linkedin.com/in/akash-gajjar-613a80278" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/akashgajjar07-hue" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <p class="foot-note">Project figures are model results unless marked as real data. Project pictures come from each project’s own site.</p>
+</footer>
+</div>
+<script src="../assets/js/site.js" defer></script>
+
+</body>
+</html>
