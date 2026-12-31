@@ -540,6 +540,14 @@ input[type=range]:active::-webkit-slider-thumb { transform: scale(1.12); }
 .contact-grid > * { min-width: 0; }
 .ct-v { min-width: 0; text-align: right; }
 @media (max-width: 600px) { .ct-links a, .ct-links button { flex-wrap: wrap; gap: 6px 16px; } .ct-links .ct-k { flex: 1 0 100%; } .ct-links .ct-v { margin-left: 0; font-size: 17px; white-space: nowrap; } .ct-links .copy-state { left: auto; right: 0; top: 18px; transform: none; } }
+/* Skills: the people and projects group spans the full row (31 Dec) */
+.skg.wide { grid-column: 1 / -1; }
+.skg.wide ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 32px; }
+@media (max-width: 1100px) { .skg.wide ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .skg.wide ul { grid-template-columns: 1fr; } }
+.hello-skills { list-style: none; margin: 22px 0 0; padding: 0; max-width: 500px; font-size: 15.5px; line-height: 1.7; color: var(--ink); }
+.hello-skills li { display: inline; white-space: nowrap; }
+.hello-skills li:not(:last-child)::after { content: "\00B7" / ""; margin: 0 .55em; color: var(--ink-3); }
 /* =========================================================
    Motion (26 Dec, Akash: "add nice animations").
    Transform and opacity only; everything is off under reduced motion.
